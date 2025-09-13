@@ -1,0 +1,21 @@
+:root{ --bg:#f5f7fb; --card:#fff; --accent:#1f6feb }
+body{font-family:Inter, system-ui, Arial; margin:0; background:var(--bg); color:#111}
+.page{min-height:100vh}
+.center{display:flex; align-items:center; justify-content:center}
+.card{background:var(--card); padding:20px; border-radius:10px; box-shadow:0 6px 20px rgba(20,20,40,0.06); width:420px}
+.topbar{display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:#fff; border-bottom:1px solid #eee}
+.container{display:flex; gap:20px; padding:20px}
+.left{width:320px}
+.right{flex:1}
+input, textarea{width:100%; padding:8px; margin:6px 0 12px; border:1px solid #ddd; border-radius:6px}
+button{background:var(--accent); color:#fff; border:none; padding:8px 12px; border-radius:6px; cursor:pointer}
+button.link{background:transparent; color:#333}
+.note{background:#fff; padding:12px; border-radius:8px; margin-bottom:10px; box-shadow:0 4px 12px rgba(20,20,40,0.03)}
+.note-head{display:flex; justify-content:space-between; align-items:center}
+.note-body{margin:8px 0}
+.note-form{display:flex; flex-direction:column}
+.error{color:#b00020}
+.msg{color:green}
+.modal{position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,0.3)}
+.modal-content{background:#fff; padding:20px; border-radius:10px; width:420px}
+.meta{font-size:13px; color:#666}
